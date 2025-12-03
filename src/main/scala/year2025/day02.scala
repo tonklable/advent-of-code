@@ -46,7 +46,6 @@ object day02 {
       candidate <- range
       if (1 until candidate.countDigit).exists(digits => candidate.countDigit % digits == 0 && candidate.isInvalid(digits))
     } yield candidate
-    print(invalid)
     invalid.sum
   }
 
